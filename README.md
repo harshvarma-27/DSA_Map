@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/harshvarma-27/DSA_Map/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshvarma-27/DSA_Map/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/harshvarma-27/DSA_Map/tree/master/0414-third-maximum-number) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/harshvarma-27/DSA_Map/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [3364-minimum-positive-sum-subarray](https://github.com/harshvarma-27/DSA_Map/tree/master/3364-minimum-positive-sum-subarray) |
 ## Hash Table
 |  |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshvarma-27/DSA_Map/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/harshvarma-27/DSA_Map/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/harshvarma-27/DSA_Map/tree/master/0414-third-maximum-number) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/harshvarma-27/DSA_Map/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Divide and Conquer
 |  |
 | ------- |
