@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/harshvarma-27/DSA_Map/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/harshvarma-27/DSA_Map/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/harshvarma-27/DSA_Map/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/harshvarma-27/DSA_Map/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/harshvarma-27/DSA_Map/tree/master/0268-missing-number) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/harshvarma-27/DSA_Map/tree/master/0004-median-of-two-sorted-arrays) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/harshvarma-27/DSA_Map/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/harshvarma-27/DSA_Map/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/harshvarma-27/DSA_Map/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/harshvarma-27/DSA_Map/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0061-rotate-list) |
 | [0147-insertion-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/harshvarma-27/DSA_Map/tree/master/0203-remove-linked-list-elements) |
 ## Two Pointers
 |  |
@@ -158,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/harshvarma-27/DSA_Map/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/harshvarma-27/DSA_Map/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0148-sort-list) |
 | [0202-happy-number](https://github.com/harshvarma-27/DSA_Map/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/harshvarma-27/DSA_Map/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/harshvarma-27/DSA_Map/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -307,4 +311,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/harshvarma-27/DSA_Map/tree/master/3364-minimum-positive-sum-subarray) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
