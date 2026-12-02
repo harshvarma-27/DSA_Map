@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/harshvarma-27/DSA_Map/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/harshvarma-27/DSA_Map/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/harshvarma-27/DSA_Map/tree/master/0136-single-number) |
+| [0164-maximum-gap](https://github.com/harshvarma-27/DSA_Map/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/harshvarma-27/DSA_Map/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/harshvarma-27/DSA_Map/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/harshvarma-27/DSA_Map/tree/master/0268-missing-number) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/harshvarma-27/DSA_Map/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/harshvarma-27/DSA_Map/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/harshvarma-27/DSA_Map/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/harshvarma-27/DSA_Map/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/harshvarma-27/DSA_Map/tree/master/0268-missing-number) |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/harshvarma-27/DSA_Map/tree/master/0164-maximum-gap) |
 | [0347-top-k-frequent-elements](https://github.com/harshvarma-27/DSA_Map/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
@@ -315,4 +318,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/harshvarma-27/DSA_Map/tree/master/0148-sort-list) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/harshvarma-27/DSA_Map/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/harshvarma-27/DSA_Map/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
