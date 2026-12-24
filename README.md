@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/harshvarma-27/DSA_Map/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harshvarma-27/DSA_Map/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/harshvarma-27/DSA_Map/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/harshvarma-27/DSA_Map/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/harshvarma-27/DSA_Map/tree/master/0205-isomorphic-strings) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harshvarma-27/DSA_Map/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/harshvarma-27/DSA_Map/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/harshvarma-27/DSA_Map/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/harshvarma-27/DSA_Map/tree/master/0043-multiply-strings) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/harshvarma-27/DSA_Map/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0220-contains-duplicate-iii](https://github.com/harshvarma-27/DSA_Map/tree/master/0220-contains-duplicate-iii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/harshvarma-27/DSA_Map/tree/master/3364-minimum-positive-sum-subarray) |
 ## Merge Sort
