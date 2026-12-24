@@ -1,7 +1,2 @@
-SELECT max(salary)  as secondhighestsalary
-    FROM (
-        SELECT salary,
-               DENSE_RANK() OVER (ORDER BY salary DESC) AS rnk
-        FROM Employee
-    ) t
-    WHERE rnk = 2
+select max(salary) as secondhighestsalary from employee
+where salary<(select max(salary) from employee)
